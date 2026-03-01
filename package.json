@@ -1,0 +1,19 @@
+{
+  "name": "redux-toolkit",
+  "version": "1.0.0",
+  "description": "redux-toolkit - REACT",
+  "scripts": {},
+  "author": "Adarsha",
+  "license": "ISC",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "@tailwindcss/postcss": "^4.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "tailwindcss": "^4.2.1"
+  }
+}
